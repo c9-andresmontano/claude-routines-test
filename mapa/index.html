@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa del loft de oficinas</title>
+<meta name="claude:search" content="Plano en planta aproximado de un loft de oficinas en un edificio de ladrillo con vigas de madera, hecho a partir de fotos. Se toca cada espacio del plano para ver su foto, acabados y notas. Parece un plano de arquitectura esquemático con una galería de fotos al lado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#07130d);--ink:light-dark(#0b0b10,#e9f3ee);--mute:light-dark(#5b6160,#9fb2a8);--line:light-dark(#0b0b10,#d8e6df);--acc:#00a862;--mist:light-dark(#eafaf2,#0e2419);
+--conc:light-dark(#e4e4e1,#3a3d3c);--carp:light-dark(#a9abad,#5a5d60);--wood:light-dark(#ecd9b8,#6b5a3f);--dwood:light-dark(#8a7a68,#4a3f33);--tile:light-dark(#cfc8bd,#55504a);--brick:#a5452f;--win:#3aa0d8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header,main,footer{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}
+h1{font:700 clamp(30px,4.5vw,48px)/1.05 "Space Grotesk",sans-serif;margin:0 0 10px}
+h2{font:700 26px/1.1 "Space Grotesk",sans-serif;margin:0 0 6px}
+.lead{max-width:70ch;color:var(--mute);margin:0 0 18px}
+.band{background:var(--mist);border-block:2px solid var(--acc)}
+main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;padding-block:22px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0}
+svg{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.room{cursor:pointer;stroke:var(--line);stroke-width:.6}
+.room:hover,.room:focus{filter:brightness(1.08);outline:none}
+.room.inf{stroke-dasharray:2 1.4}
+.room.sel{stroke:var(--acc);stroke-width:1.6}
+.lbl{font:600 3px Inter,sans-serif;fill:var(--ink);pointer-events:none;text-anchor:middle}
+.sub{font:400 2.2px Inter,sans-serif;fill:var(--ink);opacity:.75;pointer-events:none;text-anchor:middle}
+#panel{background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);border-radius:10px;overflow:hidden;align-self:start}
+#panel img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:var(--conc);max-height:460px}
+#panel .tx{padding:16px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;background:var(--acc);color:#fff;margin-bottom:8px}
+.tag.inf{background:transparent;color:var(--ink);border:1px dashed var(--ink)}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:10px 0 0;font-size:15px}
+dt{color:var(--mute)}dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.chips button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);background:var(--bg);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+footer{padding-bottom:36px}
+footer ul{padding-left:20px;max-width:75ch}
+.note{font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header>
+<h1>Mapa del loft: 11 espacios en una planta de ladrillo y madera</h1>
+<p class="lead">Plano esquemático armado a partir de 10 fotos. Toca cualquier espacio para ver su foto y sus acabados. Las líneas continuas son espacios fotografiados; las punteadas son espacios deducidos que no aparecen en ninguna foto.</p>
+</header>
+<div class="band">
+<main>
+<figure>
+<svg id="plan" viewBox="-4 -6 132 92" role="img" aria-label="Planta del loft: fila de oficinas a lo largo del muro de ladrillo norte, oficina ejecutiva con baño y clóset en la esquina este, sala abierta central con columnas y tragaluz, y cocina al oeste."></svg>
+<figcaption>Sin escala: las proporciones son aproximadas. El norte se asume hacia el muro de ladrillo con la fila de ventanas.</figcaption>
+</figure>
+<aside id="panel" aria-live="polite"></aside>
+</main>
+</div>
+<footer>
+<h2>Cómo se armó el plano</h2>
+<ul>
+<li>Las tres oficinas pequeñas y la sala doble comparten el mismo patrón: muro lateral azul marino a la izquierda, gris claro a la derecha, alfombra modular, ladrillo con ventana al fondo y el frente abierto con el riel para vidrio en el piso. Por eso las ubiqué en fila contra el mismo muro exterior.</li>
+<li>Desde la puerta de la oficina ejecutiva (foto 1) se ve un pasillo que termina en un muro de ladrillo con un andamio amarillo. El mismo andamio aparece al fondo de la sala abierta (foto 4) y dentro de la sala esquinera (foto 8). Por eso las puse en extremos opuestos del pasillo.</li>
+<li>No hay fotos de los baños comunes, del cuarto eléctrico ni de la sala con mampara de vidrio. Los saqué de lo que se alcanza a ver al fondo de la foto 4 (dos puertas grises, una puerta oscura junto a un tablero eléctrico y una mampara de vidrio verde).</li>
+</ul>
+<p class="note">Para afinarlo: las medidas de un par de paredes (o la superficie total) y la orientación real del edificio. El video no llegó; solo recibí las fotos.</p>
+</footer>
+<script>
+{
+const full={esquina:'Sala esquinera','of1':'Oficina 1','of2':'Oficina 2','of3':'Oficina 3',banos:'Baños comunes'};
+const R=[
+{id:'esquina',n:'Esquina',s:'en obra',x:0,y:0,w:20,h:24,f:'--dwood',img:8,v:1,piso:'Madera oscura',muros:'Ladrillo visto en dos muros, vigas de madera',luz:'Ventanal grande en el muro exterior',nota:'En obra: andamio, marcos de puerta metálicos apoyados en el muro y un ventilador industrial. Está al final del pasillo.'},
+{id:'of1',n:'Of. 1',s:'',x:20,y:0,w:12,h:16,f:'--carp',img:5,v:1,piso:'Alfombra modular gris',muros:'Azul marino (izq.), gris claro (der.), ladrillo al fondo',luz:'1 ventana y tragaluz; rieles de luz',nota:'Vacía. El frente está abierto, a la espera del vidrio.'},
+{id:'of2',n:'Of. 2',s:'',x:32,y:0,w:14,h:16,f:'--carp',img:6,v:1,piso:'Alfombra modular gris',muros:'Azul marino (izq.), gris claro (der.), ladrillo al fondo',luz:'2 ventanas; rieles de luz',nota:'Hay un mueble bajo, cable y perfiles metálicos. La puerta está apoyada contra la pared y todavía no se ha colgado.'},
+{id:'of3',n:'Of. 3',s:'',x:46,y:0,w:12,h:16,f:'--carp',img:7,v:1,piso:'Alfombra modular gris',muros:'Azul marino con resanes (izq.), gris claro (der.)',luz:'1 ventana y tragaluz',nota:'Llena de cajas, muestras y una tarja de acero. El muro azul tiene parches sin pintar.'},
+{id:'doble',n:'Sala doble',s:'columna al frente',x:58,y:0,w:24,h:16,f:'--carp',img:9,v:1,piso:'Alfombra modular gris',muros:'Gris claro en ambos lados, ladrillo al fondo',luz:'2 ventanas',nota:'Una columna de madera divide el frente en dos vanos. Puede ser una sala de juntas o dos oficinas. Ahora guarda materiales y una lona.'},
+{id:'pasillo',n:'Pasillo',s:'',x:20,y:16,w:64,h:6,f:'--conc',img:4,v:1,piso:'Concreto pulido gris',muros:'Frentes de oficinas (lado norte)',luz:'Plafones empotrados',nota:'Comunica la oficina ejecutiva con la sala esquinera. Al fondo se ve el andamio amarillo.'},
+{id:'abierta',n:'Sala abierta',s:'columnas + tragaluz',x:20,y:22,w:64,h:54,f:'--conc',img:4,v:1,piso:'Concreto pulido; el centro está sin terminar',muros:'Blancos, vigas y techo de madera expuestos',luz:'Tragaluz central, rieles de luz y lámparas lineales',nota:'Es el espacio principal y tiene una retícula de columnas de madera. Ahora hay mesas de trabajo, una escalera y material de obra.'},
+{id:'ejec',n:'Oficina ejecutiva',s:'3 ventanas',x:84,y:0,w:36,h:26,f:'--wood',img:1,v:1,piso:'Madera clara de duela ancha',muros:'Muro de acento azul marino, ladrillo con 3 ventanas, gris claro',luz:'Plafón con cajillo y spots empotrados',nota:'Es el espacio más terminado. La puerta da al pasillo y hay una segunda puerta lateral hacia el baño y el clóset.'},
+{id:'closet',n:'Clóset',s:'',x:84,y:26,w:14,h:12,f:'--wood',img:3,v:1,piso:'Madera',muros:'Gris claro',luz:'Sin ventana',nota:'Cuarto pequeño con puerta azul marino. Falta una tapa de registro en la pared.'},
+{id:'bano',n:'Baño privado',s:'con regadera',x:98,y:26,w:22,h:14,f:'--tile',img:2,v:1,piso:'Porcelanato gris de formato grande',muros:'Porcelanato tipo piedra',luz:'Plafón, extractor y arbotante',nota:'Terminado y en uso: regadera con mampara de vidrio, inodoro suspendido y lavabo sobre repisa negra.'},
+{id:'cocina',n:'Cocina',s:'sin gabinetes',x:0,y:24,w:20,h:36,f:'--conc',img:10,v:1,piso:'Concreto pulido',muros:'Gris claro',luz:'Spots empotrados; faltan colgantes',nota:'Faltan los gabinetes: hay tomas de agua, contactos, la caja de la campana y marcas a lápiz para los muebles. Una columna de madera queda en la entrada.'},
+{id:'banos',n:'Baños',s:'deducido',x:0,y:60,w:20,h:16,f:'--tile',v:0,piso:'—',muros:'—',luz:'—',nota:'Al fondo de la foto 4 se ven dos puertas grises juntas. Lo más probable es que sean los sanitarios. No hay foto de adentro.'},
+{id:'vidrio',n:'Sala de vidrio',s:'deducido',x:84,y:40,w:36,h:20,f:'--conc',v:0,piso:'—',muros:'Mampara de vidrio (en obra)',luz:'—',nota:'En la foto 4, a la izquierda, se ve un panel de vidrio verde. Puede ser una sala de juntas en construcción. La ubicación es aproximada.'},
+{id:'elec',n:'Cuarto eléctrico',s:'deducido',x:84,y:60,w:36,h:16,f:'--conc',v:0,piso:'—',muros:'—',luz:'—',nota:'En la foto 4 se ven una puerta oscura y, junto a ella, un tablero eléctrico. No hay foto de adentro.'}
+];
+const W=[[0,6,0,16],[22,0,30,0],[34,0,38,0],[40,0,44,0],[48,0,56,0],[62,0,68,0],[72,0,78,0],[120,4,120,9],[120,11,120,16],[120,18,120,23]];
+const posts=[];for(const x of [36,52,68])for(const y of [34,48,62])posts.push([x,y]);posts.push([70,16],[20,48]);
+const doors=[[84,19,84,23],[90,26,94,26],[104,26,108,26],[84,32,84,36],[20,66,20,70],[84,66,84,70],[84,48,84,54]];
+const svg=document.getElementById('plan'),ns='http://www.w3.org/2000/svg';
+let h=`<rect x="0" y="0" width="120" height="76" fill="none" stroke="var(--line)" stroke-width="1.6"/>`;
+h+=`<line x1="0" y1="0" x2="120" y2="0" stroke="var(--brick)" stroke-width="2"/><line x1="120" y1="0" x2="120" y2="26" stroke="var(--brick)" stroke-width="2"/><line x1="0" y1="0" x2="0" y2="24" stroke="var(--brick)" stroke-width="2"/>`;
+h+=R.map(r=>`<rect class="room${r.v?'':' inf'}" data-id="${r.id}" tabindex="0" role="button" aria-label="${full[r.id]||r.n}" x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="var(${r.f})"/>`).join('');
+h+=`<rect x="40" y="36" width="24" height="10" fill="none" stroke="var(--win)" stroke-width=".5" stroke-dasharray="1.2 .8" pointer-events="none"/><text class="sub" x="52" y="44.6">tragaluz</text>`;
+h+=W.map(w=>`<line x1="${w[0]}" y1="${w[1]}" x2="${w[2]}" y2="${w[3]}" stroke="var(--win)" stroke-width="1.6"/>`).join('');
+h+=doors.map(d=>`<line x1="${d[0]}" y1="${d[1]}" x2="${d[2]}" y2="${d[3]}" stroke="var(--bg)" stroke-width="1.4"/>`).join('');
+h+=posts.map(p=>`<rect x="${p[0]-1}" y="${p[1]-1}" width="2" height="2" fill="#8a5a2b" pointer-events="none"/>`).join('');
+h+=R.map(r=>{const cx=r.x+r.w/2,cy=r.y+r.h/2+(r.id==='abierta'?4:0);return `<text class="lbl" x="${cx}" y="${cy}">${r.n}</text>`+(r.s?`<text class="sub" x="${cx}" y="${cy+3.4}">${r.s}</text>`:'')}).join('');
+h+=`<text class="sub" x="60" y="-2.4">Muro de ladrillo · ventanas</text><g transform="translate(124,74)"><line x1="0" y1="0" x2="0" y2="-6" stroke="var(--line)" stroke-width=".5"/><polygon points="0,-7.5 -1.4,-4.8 1.4,-4.8" fill="var(--line)"/><text class="sub" x="0" y="3">N</text></g>`;
+svg.innerHTML=h;
+const panel=document.getElementById('panel');
+function show(id){
+ const r=R.find(o=>o.id===id)||R[7];
+ svg.querySelectorAll('.room').forEach(e=>e.classList.toggle('sel',e.dataset.id===r.id));
+ panel.innerHTML=(r.img?`<img src="fotos/f${r.img}.jpg" alt="Foto: ${full[r.id]||r.n}">`:'')+`<div class="tx"><span class="tag${r.v?'':' inf'}">${r.v?'Foto '+r.img:'Sin foto: deducido'}</span><h2>${full[r.id]||r.n}</h2><p>${r.nota}</p><dl><dt>Piso</dt><dd>${r.piso}</dd><dt>Muros</dt><dd>${r.muros}</dd><dt>Luz</dt><dd>${r.luz}</dd></dl><div class="chips">${R.map(o=>`<button type="button" data-id="${o.id}" aria-pressed="${o.id===r.id}">${full[o.id]||o.n}</button>`).join('')}</div></div>`;
+}
+svg.addEventListener('click',e=>{const t=e.target.closest('.room');if(t)show(t.dataset.id)});
+svg.addEventListener('keydown',e=>{const t=e.target.closest('.room');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(t.dataset.id)}});
+panel.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)show(b.dataset.id)});
+show('ejec');
+}
+</script>
+</body>
+</html>
