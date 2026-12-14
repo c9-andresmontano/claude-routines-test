@@ -48,8 +48,8 @@ footer ul{padding-left:20px;max-width:75ch}
 </head>
 <body>
 <header>
-<h1>Mapa del loft: la planta completa, revisada con el video</h1>
-<p class="lead">Plano esquemático hecho con 10 fotos y el video del recorrido (2 min 51 s). Toca un espacio para ver su imagen y sus acabados. Los espacios marcados con línea continua se ven en las imágenes; los de línea punteada solo se alcanzan a ver de pasada.</p>
+<h1>Mapa del loft: 18 espacios, corregido con el video</h1>
+<p class="lead">Plano esquemático hecho con 10 fotos y el video del recorrido (2 min 51 s), revisado segundo por segundo. Toca un espacio para ver su imagen y sus acabados.</p>
 </header>
 <div class="band">
 <main>
@@ -61,54 +61,53 @@ footer ul{padding-left:20px;max-width:75ch}
 </main>
 </div>
 <footer>
-<h2>Qué cambió con el video</h2>
+<h2>Qué se corrigió en esta versión</h2>
+<p>Volví a revisar el video segundo por segundo (172 imágenes) y corregí lo siguiente:</p>
 <ul>
-<li>El recorrido sigue este orden: sala abierta → baños → cocina y salida de emergencia → sala doble → pasillo trasero → cuarto de servicio → cuarto eléctrico → sala esquinera → oficinas 3, 2 y 1 → suite ejecutiva → regreso a la sala abierta.</li>
-<li>Los baños no son uno, sino cuatro. En la zona de servicio hay un baño de mujeres con cubículos y lavabo corrido, y otro baño con regadera de vidrio. En la suite ejecutiva hay dos baños privados.</li>
-<li>El cuarto eléctrico (con los tableros) está detrás de una puerta azul marino, en el pasillo que lleva a la sala esquinera. Junto a él hay un cuarto de servicio que sigue en obra.</li>
-<li>La suite ejecutiva tiene una segunda oficina con piso de madera y plafón con cajillo, que comunica con uno de los baños.</li>
-<li>La "sala de vidrio" que yo había supuesto no existe. Los vidrios que se ven en la sala abierta son paneles apilados, seguramente para cerrar los frentes de las oficinas.</li>
-<li>La sala doble y la cocina quedan junto a la salida de emergencia, no en la fila de oficinas.</li>
+<li><strong>La oficina ejecutiva es un solo cuarto.</strong> La "segunda oficina de madera" era la misma ejecutiva vista desde el otro lado.</li>
+<li><strong>La oficina ejecutiva tiene un solo baño privado</strong>, no dos. En el video aparece primero con la luz apagada y después encendida.</li>
+<li><strong>Agregué el baño de hombres</strong>, que tiene letrero "Men" y cubículos. Queda junto al de mujeres.</li>
+<li><strong>El cuarto que llamé "limpieza" es un cuarto mecánico:</strong> adentro hay un calentador de agua y equipos de aire.</li>
+<li><strong>Orden de la fila de baños:</strong> cuarto mecánico → hombres → mujeres → baño con regadera → cocina → salida de emergencia → sala doble.</li>
 </ul>
-<p class="note">Sigue sin escala. Con las medidas de un par de paredes, o con la superficie total, lo dejo a escala.</p>
+<p class="note">Lo que el video no deja ver con certeza es en qué muro exacto queda la fila de baños. Desde la puerta de la oficina ejecutiva se ve al fondo, del lado izquierdo, y así la dibujé. Sigue sin escala.</p>
 </footer>
 <script>
 {
 const R=[
-{id:'abierta',n:'Sala abierta',k:'Sala abierta',s:'columnas + tragaluz',x:20,y:22,w:100,h:54,f:'--conc',img:'fotos/f4.jpg',v:1,piso:'Concreto pulido; el centro está sin terminar',muros:'Blancos, techo y vigas de madera expuestos',luz:'Tragaluz, rieles de luz y lámparas lineales',nota:'Es el espacio principal y tiene una retícula de columnas de madera. Ahora hay mesas de trabajo, paneles de vidrio apilados, una escalera y material de obra.'},
-{id:'pasb',n:'',k:'Pasillo de baños',s:'',x:12,y:44,w:16,h:16,f:'--conc',img:'video/v18.jpg',v:1,piso:'Concreto pulido',muros:'Blancos',luz:'Plafones',nota:'Lleva a los baños y a la salida de emergencia, que es la puerta metálica junto al cuadro del edificio.'},
-{id:'esquina',n:'Esquina',k:'Sala esquinera',s:'en obra',x:0,y:0,w:20,h:24,f:'--dwood',img:'fotos/f8.jpg',v:1,piso:'Madera oscura',muros:'Ladrillo visto en dos muros, vigas de madera',luz:'Ventanal grande',nota:'En obra: hay un andamio, marcos metálicos y un ventilador industrial. Tiene una puerta con vidrio que da al pasillo.'},
-{id:'of3',n:'Of. 3',k:'Oficina 3',s:'',x:20,y:0,w:12,h:16,f:'--carp',img:'fotos/f7.jpg',v:1,piso:'Alfombra modular gris',muros:'Azul marino con resanes (izq.), gris claro (der.)',luz:'1 ventana y tragaluz',nota:'Está llena de cajas, muestras y una tarja de acero, como bodega temporal. Es la primera oficina viniendo desde la sala esquinera.'},
+{id:'abierta',n:'Sala abierta',k:'Sala abierta',s:'columnas + tragaluz',x:20,y:22,w:100,h:54,f:'--conc',img:'fotos/f4.jpg',v:1,piso:'Concreto pulido; el centro está sin terminar',muros:'Blancos, techo y vigas de madera expuestos',luz:'Tragaluz, rieles de luz y lámparas lineales',nota:'Es el espacio principal y tiene una retícula de columnas de madera. Ahora hay mesas de trabajo, paneles de vidrio apilados, una escalera y material de obra. Desde la puerta de la oficina ejecutiva se ven al fondo las puertas de los baños.'},
+{id:'pasb',n:'',k:'Pasillo de baños',s:'',x:16,y:40,w:4,h:22,f:'--conc',img:'video/v18.jpg',v:1,piso:'Concreto pulido',muros:'Blancos',luz:'Plafones',nota:'Franja a lo largo de las puertas de los baños, abierta hacia la sala. Lleva hasta la salida de emergencia, que está junto a un cuadro del edificio.'},
+{id:'esquina',n:'Esquina',k:'Sala esquinera',s:'en obra',x:0,y:0,w:20,h:24,f:'--dwood',img:'fotos/f8.jpg',v:1,piso:'Madera oscura',muros:'Ladrillo visto en dos muros, vigas de madera',luz:'Ventanal grande',nota:'En obra: hay un andamio, marcos metálicos y un ventilador industrial. Tiene una puerta con vidrio.'},
+{id:'of3',n:'Of. 3',k:'Oficina 3',s:'',x:20,y:0,w:12,h:16,f:'--carp',img:'fotos/f7.jpg',v:1,piso:'Alfombra modular gris',muros:'Azul marino con resanes (izq.), gris claro (der.)',luz:'1 ventana y tragaluz',nota:'Llena de cajas, muestras y una tarja de acero. Es la primera oficina viniendo desde la sala esquinera.'},
 {id:'of2',n:'Of. 2',k:'Oficina 2',s:'',x:32,y:0,w:14,h:16,f:'--carp',img:'fotos/f6.jpg',v:1,piso:'Alfombra modular gris',muros:'Azul marino (izq.), gris claro (der.)',luz:'2 ventanas',nota:'Tiene un mueble bajo, cable y perfiles. La puerta está apoyada contra la pared, todavía sin colgar.'},
-{id:'of1',n:'Of. 1',k:'Oficina 1',s:'',x:46,y:0,w:12,h:16,f:'--carp',img:'fotos/f5.jpg',v:1,piso:'Alfombra modular gris',muros:'Azul marino (izq.), gris claro (der.)',luz:'1 ventana y tragaluz',nota:'Vacía. El frente está abierto, a la espera del vidrio. Es la última oficina antes de la suite ejecutiva.'},
-{id:'pasillo',n:'Pasillo',k:'Pasillo de oficinas',s:'',x:20,y:16,w:38,h:6,f:'--conc',img:'video/v31.jpg',v:1,piso:'Concreto pulido',muros:'Frentes de las oficinas',luz:'Plafones empotrados',nota:'Va de la sala esquinera a la suite ejecutiva, pasando por el frente de las oficinas 3, 2 y 1.'},
-{id:'ejec',n:'Ejecutiva',k:'Oficina ejecutiva',s:'3 ventanas',x:58,y:0,w:26,h:20,f:'--wood',img:'fotos/f1.jpg',v:1,piso:'Madera clara de duela ancha',muros:'Acento azul marino, ladrillo con 3 ventanas',luz:'Plafón con cajillo y spots',nota:'Es el espacio más terminado. Tiene doble puerta al pasillo y una puerta lateral hacia el resto de la suite.'},
-{id:'ofb',n:'Oficina B',k:'Segunda oficina (suite)',s:'madera',x:84,y:0,w:22,h:20,f:'--wood',img:'video/v47.jpg',v:1,piso:'Madera clara',muros:'Blancos, un tramo de ladrillo',luz:'Plafón con cajillo',nota:'Aparece en el video (min 2:10 a 2:25). Tiene el mismo acabado que la ejecutiva y una puerta directa a un baño.'},
-{id:'banoA',n:'Baño A',k:'Baño privado A',s:'',x:106,y:0,w:14,h:12,f:'--tile',img:'fotos/f2.jpg',v:1,piso:'Porcelanato gris grande',muros:'Porcelanato tipo piedra',luz:'Plafón, extractor y arbotante',nota:'Terminado y en uso: regadera con mampara, inodoro suspendido y lavabo sobre repisa negra.'},
-{id:'banoB',n:'Baño B',k:'Baño privado B',s:'',x:106,y:12,w:14,h:14,f:'--tile',img:'video/v51.jpg',v:1,piso:'Mármol claro',muros:'Mármol blanco',luz:'—',nota:'Baño de mármol con regadera de vidrio, que se ve en el video al final del recorrido. Su ubicación exacta dentro de la suite es aproximada.'},
-{id:'closet',n:'Clóset',k:'Clóset',s:'',x:84,y:20,w:12,h:6,f:'--wood',img:'fotos/f3.jpg',v:1,piso:'Madera',muros:'Gris claro',luz:'Sin ventana',nota:'Cuarto pequeño con puerta azul marino. Falta una tapa de registro en la pared.'},
-{id:'elec',n:'Eléctrico',k:'Cuarto eléctrico',s:'tableros',x:0,y:24,w:20,h:10,f:'--conc',img:'video/v26.jpg',v:1,piso:'Concreto',muros:'—',luz:'—',nota:'Está detrás de una puerta azul marino, en el pasillo que lleva a la sala esquinera. Adentro están los tableros eléctricos.'},
-{id:'serv',n:'Servicio',k:'Cuarto de servicio',s:'en obra',x:0,y:34,w:20,h:10,f:'--conc',img:'video/v24.jpg',v:1,piso:'Concreto',muros:'Tablaroca sin terminar, ladrillo',luz:'—',nota:'Cuarto trasero con puerta blanca. Hay escaleras y paneles de tablaroca guardados.'},
-{id:'limp',n:'Limp.',k:'Cuarto de limpieza',s:'',x:0,y:44,w:12,h:8,f:'--wood',img:'video/v04.jpg',v:0,piso:'Madera / triplay',muros:'—',luz:'—',nota:'Cuarto pequeño con puerta oscura y una cubeta de trapeador amarilla. Se ve solo de pasada (0:09 a 0:12).'},
-{id:'muj',n:'Mujeres',k:'Baño de mujeres',s:'cubículos',x:0,y:52,w:14,h:24,f:'--tile',img:'video/v07.jpg',v:1,piso:'Porcelanato claro',muros:'Azulejo con relieve',luz:'Luz indirecta en el plafón',nota:'Tiene letrero "Women", dos o más cubículos y un lavabo corrido de cuarzo. Es probable que exista uno de hombres igual al lado; no se ve claro en el video.'},
-{id:'bano3',n:'Baño C',k:'Baño con regadera (servicio)',s:'',x:14,y:60,w:14,h:16,f:'--tile',img:'video/v15.jpg',v:1,piso:'Porcelanato claro',muros:'Azulejo geométrico gris',luz:'—',nota:'Baño individual con regadera de vidrio, inodoro y lavabo de sobreponer. Está en la zona de servicio, cerca del baño de mujeres.'},
-{id:'cocina',n:'Cocina',k:'Cocina',s:'sin gabinetes',x:28,y:60,w:20,h:16,f:'--conc',img:'fotos/f10.jpg',v:1,piso:'Concreto pulido',muros:'Gris claro',luz:'Spots; faltan colgantes',nota:'Faltan los gabinetes: hay tomas de agua, contactos, la caja de la campana y marcas a lápiz. Está junto a la salida de emergencia.'},
-{id:'doble',n:'Sala doble',k:'Sala doble',s:'columna al frente',x:48,y:60,w:26,h:16,f:'--carp',img:'fotos/f9.jpg',v:1,piso:'Alfombra modular gris',muros:'Gris claro, ladrillo al fondo',luz:'2 ventanas',nota:'Una columna de madera divide el frente en dos vanos. Puede ser una sala de juntas o dos oficinas. Ahora guarda materiales.'}
+{id:'of1',n:'Of. 1',k:'Oficina 1',s:'',x:46,y:0,w:12,h:16,f:'--carp',img:'fotos/f5.jpg',v:1,piso:'Alfombra modular gris',muros:'Azul marino (izq.), gris claro (der.)',luz:'1 ventana y tragaluz',nota:'Vacía, con el frente abierto. Es la última oficina antes de la oficina ejecutiva.'},
+{id:'pasillo',n:'Pasillo',k:'Pasillo de oficinas',s:'',x:20,y:16,w:38,h:6,f:'--conc',img:'video/v31.jpg',v:1,piso:'Concreto pulido',muros:'Frentes de las oficinas',luz:'Plafones empotrados',nota:'Va de la sala esquinera a la oficina ejecutiva, con columnas de madera del lado de la sala abierta.'},
+{id:'ejec',n:'Oficina ejecutiva',k:'Oficina ejecutiva',s:'3 ventanas',x:58,y:0,w:42,h:22,f:'--wood',img:'fotos/f1.jpg',v:1,piso:'Madera clara de duela ancha',muros:'Acento azul marino, ladrillo con 3 ventanas y un bajante negro, resto blanco',luz:'Plafón con cajillo y spots',nota:'Es un solo cuarto grande. Tiene doble puerta hacia la sala abierta, una puerta al baño privado y otra al clóset. En el mapa anterior lo había dividido por error en dos oficinas.'},
+{id:'banoA',n:'Baño',k:'Baño privado',s:'',x:100,y:0,w:20,h:11,f:'--tile',img:'fotos/f2.jpg',v:1,piso:'Porcelanato grande',muros:'Porcelanato tipo piedra',luz:'Plafón, extractor y arbotante',nota:'Es el único baño de la oficina ejecutiva: regadera con mampara, inodoro suspendido y lavabo sobre repisa negra. Antes había contado dos, pero en el video es el mismo baño con la luz apagada y luego encendida.'},
+{id:'closet',n:'Clóset',k:'Clóset',s:'',x:100,y:11,w:20,h:11,f:'--wood',img:'video/t160.jpg',v:1,piso:'Madera',muros:'Gris claro',luz:'Sin ventana',nota:'Cuarto pequeño con puerta de vidrio esmerilado y marco azul marino, dentro de la oficina ejecutiva.'},
+{id:'elec',n:'Eléctrico',k:'Cuarto eléctrico',s:'tableros',x:0,y:24,w:20,h:8,f:'--conc',img:'video/v26.jpg',v:1,piso:'Concreto',muros:'—',luz:'—',nota:'Puerta azul marino junto a la sala esquinera. Adentro están los tableros eléctricos.'},
+{id:'serv',n:'Servicio',k:'Pasillo de servicio',s:'en obra',x:0,y:32,w:20,h:8,f:'--conc',img:'video/v24.jpg',v:1,piso:'Concreto',muros:'Tablaroca sin terminar, ladrillo',luz:'—',nota:'Pasillo trasero que termina en una puerta blanca. Hay escaleras y tablaroca guardadas.'},
+{id:'mec',n:'Mec.',k:'Cuarto mecánico',s:'',x:0,y:40,w:16,h:7,f:'--wood',img:'video/t9.jpg',v:1,piso:'Triplay',muros:'—',luz:'—',nota:'Puerta azul marino. Adentro hay un calentador de agua, equipos de aire y una cubeta de trapeador. Es la primera puerta de la fila de baños.'},
+{id:'hom',n:'Hombres',k:'Baño de hombres',s:'',x:0,y:47,w:16,h:8,f:'--tile',img:'video/t21.jpg',v:1,piso:'Porcelanato claro',muros:'Azulejo con relieve',luz:'Luz indirecta en el plafón',nota:'Tiene letrero "Men", cubículos y un lavabo corrido de cuarzo con espejo iluminado. Está junto al cuarto mecánico.'},
+{id:'muj',n:'Mujeres',k:'Baño de mujeres',s:'',x:0,y:55,w:16,h:8,f:'--tile',img:'video/t31.jpg',v:1,piso:'Porcelanato claro',muros:'Azulejo con relieve',luz:'Luz indirecta en el plafón',nota:'Tiene letrero "Women", cubículos y lavabo con espejo iluminado. Es la puerta que sigue después del de hombres.'},
+{id:'bano3',n:'Regadera',k:'Baño con regadera',s:'',x:0,y:63,w:16,h:13,f:'--tile',img:'video/v15.jpg',v:1,piso:'Porcelanato claro',muros:'Azulejo geométrico gris',luz:'—',nota:'Baño individual con regadera de vidrio, inodoro y lavabo de sobreponer. Es la tercera puerta de la fila de baños.'},
+{id:'cocina',n:'Cocina',k:'Cocina',s:'sin gabinetes',x:20,y:62,w:20,h:14,f:'--conc',img:'fotos/f10.jpg',v:1,piso:'Concreto pulido',muros:'Gris claro',luz:'Spots; faltan colgantes',nota:'Faltan los gabinetes: hay tomas de agua, contactos, la caja de la campana y marcas a lápiz. Viene después de los baños, antes de la salida de emergencia.'},
+{id:'doble',n:'Sala doble',k:'Sala doble',s:'columna al frente',x:48,y:62,w:26,h:14,f:'--carp',img:'fotos/f9.jpg',v:1,piso:'Alfombra modular gris',muros:'Gris claro, ladrillo al fondo',luz:'2 ventanas',nota:'Está justo después de la salida de emergencia. Una columna de madera divide el frente en dos vanos. Ahora guarda materiales.'}
 ];
 const full=Object.fromEntries(R.map(r=>[r.id,r.k]));
-const W=[[0,6,0,16],[22,0,30,0],[34,0,38,0],[40,0,44,0],[48,0,56,0],[61,0,66,0],[68,0,74,0],[76,0,81,0],[90,0,98,0],[53,76,59,76],[63,76,69,76]];
-const posts=[[61,60],[48,62]];for(const x of [36,52,68,84,100])for(const y of [32,46])posts.push([x,y]);
-const doors=[[20,18,20,22],[22,16,30,16],[34,16,44,16],[48,16,56,16],[58,16,58,20],[84,8,84,12],[106,4,106,8],[106,16,106,20],[88,26,92,26],[20,27,20,31],[20,37,20,41],[12,46,12,50],[14,53,14,57],[18,60,22,60],[30,60,46,60],[50,60,60,60],[62,60,72,60]];
+const W=[[0,6,0,16],[22,0,30,0],[34,0,38,0],[40,0,44,0],[48,0,56,0],[64,0,70,0],[76,0,82,0],[88,0,94,0],[52,76,58,76],[64,76,70,76]];
+const posts=[[61,62],[40,64]];for(const x of [36,52,68,84,100])for(const y of [32,46])posts.push([x,y]);
+const doors=[[20,18,20,22],[22,16,30,16],[34,16,44,16],[48,16,56,16],[66,22,74,22],[100,4,100,8],[100,14,100,18],[20,26,20,30],[20,34,20,38],[16,42,16,46],[16,49,16,53],[16,57,16,61],[16,66,16,70],[22,62,38,62],[50,62,60,62],[62,62,72,62]];
 const svg=document.getElementById('plan');
 let h=`<rect x="0" y="0" width="120" height="76" fill="none" stroke="var(--line)" stroke-width="1.6"/>`;
-h+=`<line x1="0" y1="0" x2="120" y2="0" stroke="var(--brick)" stroke-width="2"/><line x1="0" y1="0" x2="0" y2="24" stroke="var(--brick)" stroke-width="2"/><line x1="48" y1="76" x2="74" y2="76" stroke="var(--brick)" stroke-width="2"/>`;
+h+=`<line x1="0" y1="0" x2="120" y2="0" stroke="var(--brick)" stroke-width="2"/><line x1="0" y1="0" x2="0" y2="24" stroke="var(--brick)" stroke-width="2"/><line x1="48" y1="76" x2="74" y2="76" stroke="var(--brick)" stroke-width="2"/><line x1="0" y1="0" x2="0" y2="24" stroke="var(--brick)" stroke-width="2"/>`;
 h+=R.map(r=>`<rect class="room${r.v?'':' inf'}" data-id="${r.id}" tabindex="0" role="button" aria-label="${r.k}" x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="var(${r.f})"/>`).join('');
 h+=`<rect x="55" y="34" width="10" height="10" fill="none" stroke="var(--win)" stroke-width=".5" stroke-dasharray="1.2 .8" pointer-events="none"/><text class="sub" x="60" y="39.8">tragaluz</text>`;
 h+=W.map(w=>`<line x1="${w[0]}" y1="${w[1]}" x2="${w[2]}" y2="${w[3]}" stroke="var(--win)" stroke-width="1.6"/>`).join('');
 h+=doors.map(d=>`<line x1="${d[0]}" y1="${d[1]}" x2="${d[2]}" y2="${d[3]}" stroke="var(--bg)" stroke-width="1.4"/>`).join('');
 h+=posts.map(p=>`<rect x="${p[0]-1}" y="${p[1]-1}" width="2" height="2" fill="#8a5a2b" pointer-events="none"/>`).join('');
 h+=R.filter(r=>r.n).map(r=>{const cx=r.x+r.w/2,cy=r.y+r.h/2+(r.id==='abierta'?5:0);return `<text class="lbl" x="${cx}" y="${cy}">${r.n}</text>`+(r.s?`<text class="sub" x="${cx}" y="${cy+3.4}">${r.s}</text>`:'')}).join('');
-h+=`<g pointer-events="none"><rect x="23" y="49" width="4" height="4" fill="#d33"/><text class="sub" x="20" y="57">salida</text></g>`;
+h+=`<g pointer-events="none"><rect x="42" y="73" width="4" height="3" fill="#d33"/><text class="sub" x="44" y="71">salida</text></g>`;
 h+=`<text class="sub" x="40" y="-2.4">Muro de ladrillo · ventanas</text><g transform="translate(124,74)"><line x1="0" y1="0" x2="0" y2="-6" stroke="var(--line)" stroke-width=".5"/><polygon points="0,-7.5 -1.4,-4.8 1.4,-4.8" fill="var(--line)"/><text class="sub" x="0" y="3">N</text></g>`;
 svg.innerHTML=h;
 const panel=document.getElementById('panel');
