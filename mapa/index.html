@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mapa del loft de oficinas</title>
-<meta name="claude:search" content="Plano en planta aproximado de un loft de oficinas en un edificio de ladrillo con vigas de madera, hecho a partir de fotos. Se toca cada espacio del plano para ver su foto, acabados y notas. Parece un plano de arquitectura esquemático con una galería de fotos al lado.">
+<meta name="claude:search" content="Plano en planta aproximado de un loft de oficinas en un edificio de ladrillo con vigas de madera, hecho a partir de fotos y de un video del recorrido. Se toca cada espacio del plano para ver su foto, acabados y notas. Parece un plano de arquitectura esquemático con una galería de fotos al lado.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -48,65 +48,75 @@ footer ul{padding-left:20px;max-width:75ch}
 </head>
 <body>
 <header>
-<h1>Mapa del loft: 11 espacios en una planta de ladrillo y madera</h1>
-<p class="lead">Plano esquemático armado a partir de 10 fotos. Toca cualquier espacio para ver su foto y sus acabados. Las líneas continuas son espacios fotografiados; las punteadas son espacios deducidos que no aparecen en ninguna foto.</p>
+<h1>Mapa del loft: la planta completa, revisada con el video</h1>
+<p class="lead">Plano esquemático hecho con 10 fotos y el video del recorrido (2 min 51 s). Toca un espacio para ver su imagen y sus acabados. Los espacios marcados con línea continua se ven en las imágenes; los de línea punteada solo se alcanzan a ver de pasada.</p>
 </header>
 <div class="band">
 <main>
 <figure>
-<svg id="plan" viewBox="-4 -6 132 92" role="img" aria-label="Planta del loft: fila de oficinas a lo largo del muro de ladrillo norte, oficina ejecutiva con baño y clóset en la esquina este, sala abierta central con columnas y tragaluz, y cocina al oeste."></svg>
-<figcaption>Sin escala: las proporciones son aproximadas. El norte se asume hacia el muro de ladrillo con la fila de ventanas.</figcaption>
+<svg id="plan" viewBox="-4 -6 132 92" role="img" aria-label="Planta del loft: oficinas y sala esquinera a lo largo del muro de ladrillo norte, suite ejecutiva al este, cuartos de servicio y baños al oeste, cocina y sala doble al sur, y la sala abierta con columnas al centro."></svg>
+<figcaption>Sin escala: las proporciones son aproximadas. El norte se asume hacia la fila de oficinas con ventanas. Los cuadros cafés son las columnas de madera.</figcaption>
 </figure>
 <aside id="panel" aria-live="polite"></aside>
 </main>
 </div>
 <footer>
-<h2>Cómo se armó el plano</h2>
+<h2>Qué cambió con el video</h2>
 <ul>
-<li>Las tres oficinas pequeñas y la sala doble comparten el mismo patrón: muro lateral azul marino a la izquierda, gris claro a la derecha, alfombra modular, ladrillo con ventana al fondo y el frente abierto con el riel para vidrio en el piso. Por eso las ubiqué en fila contra el mismo muro exterior.</li>
-<li>Desde la puerta de la oficina ejecutiva (foto 1) se ve un pasillo que termina en un muro de ladrillo con un andamio amarillo. El mismo andamio aparece al fondo de la sala abierta (foto 4) y dentro de la sala esquinera (foto 8). Por eso las puse en extremos opuestos del pasillo.</li>
-<li>No hay fotos de los baños comunes, del cuarto eléctrico ni de la sala con mampara de vidrio. Los saqué de lo que se alcanza a ver al fondo de la foto 4 (dos puertas grises, una puerta oscura junto a un tablero eléctrico y una mampara de vidrio verde).</li>
+<li>El recorrido sigue este orden: sala abierta → baños → cocina y salida de emergencia → sala doble → pasillo trasero → cuarto de servicio → cuarto eléctrico → sala esquinera → oficinas 3, 2 y 1 → suite ejecutiva → regreso a la sala abierta.</li>
+<li>Los baños no son uno, sino cuatro. En la zona de servicio hay un baño de mujeres con cubículos y lavabo corrido, y otro baño con regadera de vidrio. En la suite ejecutiva hay dos baños privados.</li>
+<li>El cuarto eléctrico (con los tableros) está detrás de una puerta azul marino, en el pasillo que lleva a la sala esquinera. Junto a él hay un cuarto de servicio que sigue en obra.</li>
+<li>La suite ejecutiva tiene una segunda oficina con piso de madera y plafón con cajillo, que comunica con uno de los baños.</li>
+<li>La "sala de vidrio" que yo había supuesto no existe. Los vidrios que se ven en la sala abierta son paneles apilados, seguramente para cerrar los frentes de las oficinas.</li>
+<li>La sala doble y la cocina quedan junto a la salida de emergencia, no en la fila de oficinas.</li>
 </ul>
-<p class="note">Para afinarlo: las medidas de un par de paredes (o la superficie total) y la orientación real del edificio. El video no llegó; solo recibí las fotos.</p>
+<p class="note">Sigue sin escala. Con las medidas de un par de paredes, o con la superficie total, lo dejo a escala.</p>
 </footer>
 <script>
 {
-const full={esquina:'Sala esquinera','of1':'Oficina 1','of2':'Oficina 2','of3':'Oficina 3',banos:'Baños comunes'};
 const R=[
-{id:'esquina',n:'Esquina',s:'en obra',x:0,y:0,w:20,h:24,f:'--dwood',img:8,v:1,piso:'Madera oscura',muros:'Ladrillo visto en dos muros, vigas de madera',luz:'Ventanal grande en el muro exterior',nota:'En obra: andamio, marcos de puerta metálicos apoyados en el muro y un ventilador industrial. Está al final del pasillo.'},
-{id:'of1',n:'Of. 1',s:'',x:20,y:0,w:12,h:16,f:'--carp',img:5,v:1,piso:'Alfombra modular gris',muros:'Azul marino (izq.), gris claro (der.), ladrillo al fondo',luz:'1 ventana y tragaluz; rieles de luz',nota:'Vacía. El frente está abierto, a la espera del vidrio.'},
-{id:'of2',n:'Of. 2',s:'',x:32,y:0,w:14,h:16,f:'--carp',img:6,v:1,piso:'Alfombra modular gris',muros:'Azul marino (izq.), gris claro (der.), ladrillo al fondo',luz:'2 ventanas; rieles de luz',nota:'Hay un mueble bajo, cable y perfiles metálicos. La puerta está apoyada contra la pared y todavía no se ha colgado.'},
-{id:'of3',n:'Of. 3',s:'',x:46,y:0,w:12,h:16,f:'--carp',img:7,v:1,piso:'Alfombra modular gris',muros:'Azul marino con resanes (izq.), gris claro (der.)',luz:'1 ventana y tragaluz',nota:'Llena de cajas, muestras y una tarja de acero. El muro azul tiene parches sin pintar.'},
-{id:'doble',n:'Sala doble',s:'columna al frente',x:58,y:0,w:24,h:16,f:'--carp',img:9,v:1,piso:'Alfombra modular gris',muros:'Gris claro en ambos lados, ladrillo al fondo',luz:'2 ventanas',nota:'Una columna de madera divide el frente en dos vanos. Puede ser una sala de juntas o dos oficinas. Ahora guarda materiales y una lona.'},
-{id:'pasillo',n:'Pasillo',s:'',x:20,y:16,w:64,h:6,f:'--conc',img:4,v:1,piso:'Concreto pulido gris',muros:'Frentes de oficinas (lado norte)',luz:'Plafones empotrados',nota:'Comunica la oficina ejecutiva con la sala esquinera. Al fondo se ve el andamio amarillo.'},
-{id:'abierta',n:'Sala abierta',s:'columnas + tragaluz',x:20,y:22,w:64,h:54,f:'--conc',img:4,v:1,piso:'Concreto pulido; el centro está sin terminar',muros:'Blancos, vigas y techo de madera expuestos',luz:'Tragaluz central, rieles de luz y lámparas lineales',nota:'Es el espacio principal y tiene una retícula de columnas de madera. Ahora hay mesas de trabajo, una escalera y material de obra.'},
-{id:'ejec',n:'Oficina ejecutiva',s:'3 ventanas',x:84,y:0,w:36,h:26,f:'--wood',img:1,v:1,piso:'Madera clara de duela ancha',muros:'Muro de acento azul marino, ladrillo con 3 ventanas, gris claro',luz:'Plafón con cajillo y spots empotrados',nota:'Es el espacio más terminado. La puerta da al pasillo y hay una segunda puerta lateral hacia el baño y el clóset.'},
-{id:'closet',n:'Clóset',s:'',x:84,y:26,w:14,h:12,f:'--wood',img:3,v:1,piso:'Madera',muros:'Gris claro',luz:'Sin ventana',nota:'Cuarto pequeño con puerta azul marino. Falta una tapa de registro en la pared.'},
-{id:'bano',n:'Baño privado',s:'con regadera',x:98,y:26,w:22,h:14,f:'--tile',img:2,v:1,piso:'Porcelanato gris de formato grande',muros:'Porcelanato tipo piedra',luz:'Plafón, extractor y arbotante',nota:'Terminado y en uso: regadera con mampara de vidrio, inodoro suspendido y lavabo sobre repisa negra.'},
-{id:'cocina',n:'Cocina',s:'sin gabinetes',x:0,y:24,w:20,h:36,f:'--conc',img:10,v:1,piso:'Concreto pulido',muros:'Gris claro',luz:'Spots empotrados; faltan colgantes',nota:'Faltan los gabinetes: hay tomas de agua, contactos, la caja de la campana y marcas a lápiz para los muebles. Una columna de madera queda en la entrada.'},
-{id:'banos',n:'Baños',s:'deducido',x:0,y:60,w:20,h:16,f:'--tile',v:0,piso:'—',muros:'—',luz:'—',nota:'Al fondo de la foto 4 se ven dos puertas grises juntas. Lo más probable es que sean los sanitarios. No hay foto de adentro.'},
-{id:'vidrio',n:'Sala de vidrio',s:'deducido',x:84,y:40,w:36,h:20,f:'--conc',v:0,piso:'—',muros:'Mampara de vidrio (en obra)',luz:'—',nota:'En la foto 4, a la izquierda, se ve un panel de vidrio verde. Puede ser una sala de juntas en construcción. La ubicación es aproximada.'},
-{id:'elec',n:'Cuarto eléctrico',s:'deducido',x:84,y:60,w:36,h:16,f:'--conc',v:0,piso:'—',muros:'—',luz:'—',nota:'En la foto 4 se ven una puerta oscura y, junto a ella, un tablero eléctrico. No hay foto de adentro.'}
+{id:'abierta',n:'Sala abierta',k:'Sala abierta',s:'columnas + tragaluz',x:20,y:22,w:100,h:54,f:'--conc',img:'fotos/f4.jpg',v:1,piso:'Concreto pulido; el centro está sin terminar',muros:'Blancos, techo y vigas de madera expuestos',luz:'Tragaluz, rieles de luz y lámparas lineales',nota:'Es el espacio principal y tiene una retícula de columnas de madera. Ahora hay mesas de trabajo, paneles de vidrio apilados, una escalera y material de obra.'},
+{id:'pasb',n:'',k:'Pasillo de baños',s:'',x:12,y:44,w:16,h:16,f:'--conc',img:'video/v18.jpg',v:1,piso:'Concreto pulido',muros:'Blancos',luz:'Plafones',nota:'Lleva a los baños y a la salida de emergencia, que es la puerta metálica junto al cuadro del edificio.'},
+{id:'esquina',n:'Esquina',k:'Sala esquinera',s:'en obra',x:0,y:0,w:20,h:24,f:'--dwood',img:'fotos/f8.jpg',v:1,piso:'Madera oscura',muros:'Ladrillo visto en dos muros, vigas de madera',luz:'Ventanal grande',nota:'En obra: hay un andamio, marcos metálicos y un ventilador industrial. Tiene una puerta con vidrio que da al pasillo.'},
+{id:'of3',n:'Of. 3',k:'Oficina 3',s:'',x:20,y:0,w:12,h:16,f:'--carp',img:'fotos/f7.jpg',v:1,piso:'Alfombra modular gris',muros:'Azul marino con resanes (izq.), gris claro (der.)',luz:'1 ventana y tragaluz',nota:'Está llena de cajas, muestras y una tarja de acero, como bodega temporal. Es la primera oficina viniendo desde la sala esquinera.'},
+{id:'of2',n:'Of. 2',k:'Oficina 2',s:'',x:32,y:0,w:14,h:16,f:'--carp',img:'fotos/f6.jpg',v:1,piso:'Alfombra modular gris',muros:'Azul marino (izq.), gris claro (der.)',luz:'2 ventanas',nota:'Tiene un mueble bajo, cable y perfiles. La puerta está apoyada contra la pared, todavía sin colgar.'},
+{id:'of1',n:'Of. 1',k:'Oficina 1',s:'',x:46,y:0,w:12,h:16,f:'--carp',img:'fotos/f5.jpg',v:1,piso:'Alfombra modular gris',muros:'Azul marino (izq.), gris claro (der.)',luz:'1 ventana y tragaluz',nota:'Vacía. El frente está abierto, a la espera del vidrio. Es la última oficina antes de la suite ejecutiva.'},
+{id:'pasillo',n:'Pasillo',k:'Pasillo de oficinas',s:'',x:20,y:16,w:38,h:6,f:'--conc',img:'video/v31.jpg',v:1,piso:'Concreto pulido',muros:'Frentes de las oficinas',luz:'Plafones empotrados',nota:'Va de la sala esquinera a la suite ejecutiva, pasando por el frente de las oficinas 3, 2 y 1.'},
+{id:'ejec',n:'Ejecutiva',k:'Oficina ejecutiva',s:'3 ventanas',x:58,y:0,w:26,h:20,f:'--wood',img:'fotos/f1.jpg',v:1,piso:'Madera clara de duela ancha',muros:'Acento azul marino, ladrillo con 3 ventanas',luz:'Plafón con cajillo y spots',nota:'Es el espacio más terminado. Tiene doble puerta al pasillo y una puerta lateral hacia el resto de la suite.'},
+{id:'ofb',n:'Oficina B',k:'Segunda oficina (suite)',s:'madera',x:84,y:0,w:22,h:20,f:'--wood',img:'video/v47.jpg',v:1,piso:'Madera clara',muros:'Blancos, un tramo de ladrillo',luz:'Plafón con cajillo',nota:'Aparece en el video (min 2:10 a 2:25). Tiene el mismo acabado que la ejecutiva y una puerta directa a un baño.'},
+{id:'banoA',n:'Baño A',k:'Baño privado A',s:'',x:106,y:0,w:14,h:12,f:'--tile',img:'fotos/f2.jpg',v:1,piso:'Porcelanato gris grande',muros:'Porcelanato tipo piedra',luz:'Plafón, extractor y arbotante',nota:'Terminado y en uso: regadera con mampara, inodoro suspendido y lavabo sobre repisa negra.'},
+{id:'banoB',n:'Baño B',k:'Baño privado B',s:'',x:106,y:12,w:14,h:14,f:'--tile',img:'video/v51.jpg',v:1,piso:'Mármol claro',muros:'Mármol blanco',luz:'—',nota:'Baño de mármol con regadera de vidrio, que se ve en el video al final del recorrido. Su ubicación exacta dentro de la suite es aproximada.'},
+{id:'closet',n:'Clóset',k:'Clóset',s:'',x:84,y:20,w:12,h:6,f:'--wood',img:'fotos/f3.jpg',v:1,piso:'Madera',muros:'Gris claro',luz:'Sin ventana',nota:'Cuarto pequeño con puerta azul marino. Falta una tapa de registro en la pared.'},
+{id:'elec',n:'Eléctrico',k:'Cuarto eléctrico',s:'tableros',x:0,y:24,w:20,h:10,f:'--conc',img:'video/v26.jpg',v:1,piso:'Concreto',muros:'—',luz:'—',nota:'Está detrás de una puerta azul marino, en el pasillo que lleva a la sala esquinera. Adentro están los tableros eléctricos.'},
+{id:'serv',n:'Servicio',k:'Cuarto de servicio',s:'en obra',x:0,y:34,w:20,h:10,f:'--conc',img:'video/v24.jpg',v:1,piso:'Concreto',muros:'Tablaroca sin terminar, ladrillo',luz:'—',nota:'Cuarto trasero con puerta blanca. Hay escaleras y paneles de tablaroca guardados.'},
+{id:'limp',n:'Limp.',k:'Cuarto de limpieza',s:'',x:0,y:44,w:12,h:8,f:'--wood',img:'video/v04.jpg',v:0,piso:'Madera / triplay',muros:'—',luz:'—',nota:'Cuarto pequeño con puerta oscura y una cubeta de trapeador amarilla. Se ve solo de pasada (0:09 a 0:12).'},
+{id:'muj',n:'Mujeres',k:'Baño de mujeres',s:'cubículos',x:0,y:52,w:14,h:24,f:'--tile',img:'video/v07.jpg',v:1,piso:'Porcelanato claro',muros:'Azulejo con relieve',luz:'Luz indirecta en el plafón',nota:'Tiene letrero "Women", dos o más cubículos y un lavabo corrido de cuarzo. Es probable que exista uno de hombres igual al lado; no se ve claro en el video.'},
+{id:'bano3',n:'Baño C',k:'Baño con regadera (servicio)',s:'',x:14,y:60,w:14,h:16,f:'--tile',img:'video/v15.jpg',v:1,piso:'Porcelanato claro',muros:'Azulejo geométrico gris',luz:'—',nota:'Baño individual con regadera de vidrio, inodoro y lavabo de sobreponer. Está en la zona de servicio, cerca del baño de mujeres.'},
+{id:'cocina',n:'Cocina',k:'Cocina',s:'sin gabinetes',x:28,y:60,w:20,h:16,f:'--conc',img:'fotos/f10.jpg',v:1,piso:'Concreto pulido',muros:'Gris claro',luz:'Spots; faltan colgantes',nota:'Faltan los gabinetes: hay tomas de agua, contactos, la caja de la campana y marcas a lápiz. Está junto a la salida de emergencia.'},
+{id:'doble',n:'Sala doble',k:'Sala doble',s:'columna al frente',x:48,y:60,w:26,h:16,f:'--carp',img:'fotos/f9.jpg',v:1,piso:'Alfombra modular gris',muros:'Gris claro, ladrillo al fondo',luz:'2 ventanas',nota:'Una columna de madera divide el frente en dos vanos. Puede ser una sala de juntas o dos oficinas. Ahora guarda materiales.'}
 ];
-const W=[[0,6,0,16],[22,0,30,0],[34,0,38,0],[40,0,44,0],[48,0,56,0],[62,0,68,0],[72,0,78,0],[120,4,120,9],[120,11,120,16],[120,18,120,23]];
-const posts=[];for(const x of [36,52,68])for(const y of [34,48,62])posts.push([x,y]);posts.push([70,16],[20,48]);
-const doors=[[84,19,84,23],[90,26,94,26],[104,26,108,26],[84,32,84,36],[20,66,20,70],[84,66,84,70],[84,48,84,54]];
-const svg=document.getElementById('plan'),ns='http://www.w3.org/2000/svg';
+const full=Object.fromEntries(R.map(r=>[r.id,r.k]));
+const W=[[0,6,0,16],[22,0,30,0],[34,0,38,0],[40,0,44,0],[48,0,56,0],[61,0,66,0],[68,0,74,0],[76,0,81,0],[90,0,98,0],[53,76,59,76],[63,76,69,76]];
+const posts=[[61,60],[48,62]];for(const x of [36,52,68,84,100])for(const y of [32,46])posts.push([x,y]);
+const doors=[[20,18,20,22],[22,16,30,16],[34,16,44,16],[48,16,56,16],[58,16,58,20],[84,8,84,12],[106,4,106,8],[106,16,106,20],[88,26,92,26],[20,27,20,31],[20,37,20,41],[12,46,12,50],[14,53,14,57],[18,60,22,60],[30,60,46,60],[50,60,60,60],[62,60,72,60]];
+const svg=document.getElementById('plan');
 let h=`<rect x="0" y="0" width="120" height="76" fill="none" stroke="var(--line)" stroke-width="1.6"/>`;
-h+=`<line x1="0" y1="0" x2="120" y2="0" stroke="var(--brick)" stroke-width="2"/><line x1="120" y1="0" x2="120" y2="26" stroke="var(--brick)" stroke-width="2"/><line x1="0" y1="0" x2="0" y2="24" stroke="var(--brick)" stroke-width="2"/>`;
-h+=R.map(r=>`<rect class="room${r.v?'':' inf'}" data-id="${r.id}" tabindex="0" role="button" aria-label="${full[r.id]||r.n}" x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="var(${r.f})"/>`).join('');
-h+=`<rect x="40" y="36" width="24" height="10" fill="none" stroke="var(--win)" stroke-width=".5" stroke-dasharray="1.2 .8" pointer-events="none"/><text class="sub" x="52" y="44.6">tragaluz</text>`;
+h+=`<line x1="0" y1="0" x2="120" y2="0" stroke="var(--brick)" stroke-width="2"/><line x1="0" y1="0" x2="0" y2="24" stroke="var(--brick)" stroke-width="2"/><line x1="48" y1="76" x2="74" y2="76" stroke="var(--brick)" stroke-width="2"/>`;
+h+=R.map(r=>`<rect class="room${r.v?'':' inf'}" data-id="${r.id}" tabindex="0" role="button" aria-label="${r.k}" x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="var(${r.f})"/>`).join('');
+h+=`<rect x="55" y="34" width="10" height="10" fill="none" stroke="var(--win)" stroke-width=".5" stroke-dasharray="1.2 .8" pointer-events="none"/><text class="sub" x="60" y="39.8">tragaluz</text>`;
 h+=W.map(w=>`<line x1="${w[0]}" y1="${w[1]}" x2="${w[2]}" y2="${w[3]}" stroke="var(--win)" stroke-width="1.6"/>`).join('');
 h+=doors.map(d=>`<line x1="${d[0]}" y1="${d[1]}" x2="${d[2]}" y2="${d[3]}" stroke="var(--bg)" stroke-width="1.4"/>`).join('');
 h+=posts.map(p=>`<rect x="${p[0]-1}" y="${p[1]-1}" width="2" height="2" fill="#8a5a2b" pointer-events="none"/>`).join('');
-h+=R.map(r=>{const cx=r.x+r.w/2,cy=r.y+r.h/2+(r.id==='abierta'?4:0);return `<text class="lbl" x="${cx}" y="${cy}">${r.n}</text>`+(r.s?`<text class="sub" x="${cx}" y="${cy+3.4}">${r.s}</text>`:'')}).join('');
-h+=`<text class="sub" x="60" y="-2.4">Muro de ladrillo · ventanas</text><g transform="translate(124,74)"><line x1="0" y1="0" x2="0" y2="-6" stroke="var(--line)" stroke-width=".5"/><polygon points="0,-7.5 -1.4,-4.8 1.4,-4.8" fill="var(--line)"/><text class="sub" x="0" y="3">N</text></g>`;
+h+=R.filter(r=>r.n).map(r=>{const cx=r.x+r.w/2,cy=r.y+r.h/2+(r.id==='abierta'?5:0);return `<text class="lbl" x="${cx}" y="${cy}">${r.n}</text>`+(r.s?`<text class="sub" x="${cx}" y="${cy+3.4}">${r.s}</text>`:'')}).join('');
+h+=`<g pointer-events="none"><rect x="23" y="49" width="4" height="4" fill="#d33"/><text class="sub" x="20" y="57">salida</text></g>`;
+h+=`<text class="sub" x="40" y="-2.4">Muro de ladrillo · ventanas</text><g transform="translate(124,74)"><line x1="0" y1="0" x2="0" y2="-6" stroke="var(--line)" stroke-width=".5"/><polygon points="0,-7.5 -1.4,-4.8 1.4,-4.8" fill="var(--line)"/><text class="sub" x="0" y="3">N</text></g>`;
 svg.innerHTML=h;
 const panel=document.getElementById('panel');
 function show(id){
- const r=R.find(o=>o.id===id)||R[7];
+ const r=R.find(o=>o.id===id)||R.find(o=>o.id==='ejec');
  svg.querySelectorAll('.room').forEach(e=>e.classList.toggle('sel',e.dataset.id===r.id));
- panel.innerHTML=(r.img?`<img src="fotos/f${r.img}.jpg" alt="Foto: ${full[r.id]||r.n}">`:'')+`<div class="tx"><span class="tag${r.v?'':' inf'}">${r.v?'Foto '+r.img:'Sin foto: deducido'}</span><h2>${full[r.id]||r.n}</h2><p>${r.nota}</p><dl><dt>Piso</dt><dd>${r.piso}</dd><dt>Muros</dt><dd>${r.muros}</dd><dt>Luz</dt><dd>${r.luz}</dd></dl><div class="chips">${R.map(o=>`<button type="button" data-id="${o.id}" aria-pressed="${o.id===r.id}">${full[o.id]||o.n}</button>`).join('')}</div></div>`;
+ const src=r.img.startsWith('video')?'Video':'Foto '+r.img.replace(/\D/g,'');
+ panel.innerHTML=`<img src="${r.img}" alt="${r.k}"><div class="tx"><span class="tag${r.v?'':' inf'}">${src}</span><h2>${r.k}</h2><p>${r.nota}</p><dl><dt>Piso</dt><dd>${r.piso}</dd><dt>Muros</dt><dd>${r.muros}</dd><dt>Luz</dt><dd>${r.luz}</dd></dl><div class="chips">${R.map(o=>`<button type="button" data-id="${o.id}" aria-pressed="${o.id===r.id}">${o.k}</button>`).join('')}</div></div>`;
 }
 svg.addEventListener('click',e=>{const t=e.target.closest('.room');if(t)show(t.dataset.id)});
 svg.addEventListener('keydown',e=>{const t=e.target.closest('.room');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(t.dataset.id)}});
